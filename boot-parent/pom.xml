@@ -65,7 +65,7 @@
 		<reactor-bom.version>2026.0.0</reactor-bom.version>
 		<rsocket-bom.version>1.1.5</rsocket-bom.version>
 
-		<hibernate-validator.version>9.1.6.Final</hibernate-validator.version>
+		<hibernate-validator.version>9.2.0.Final</hibernate-validator.version>
 
 		<aspectj.version>1.9.27</aspectj.version>
 
